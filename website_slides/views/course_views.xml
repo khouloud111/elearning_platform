@@ -1,0 +1,39 @@
+<odoo>
+
+    <!-- Liste -->
+    <record id="view_elearning_course_list" model="ir.ui.view">
+        <field name="name">elearning.course.list</field>
+        <field name="model">elearning.course</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Formulaire -->
+    <record id="view_elearning_course_form" model="ir.ui.view">
+        <field name="name">elearning.course.form</field>
+        <field name="model">elearning.course</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="description"/>
+                        <field name="active"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Action -->
+    <record id="action_elearning_course" model="ir.actions.act_window">
+        <field name="name">Cours</field>
+        <field name="res_model">elearning.course</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+</odoo>

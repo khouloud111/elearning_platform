@@ -1,0 +1,14 @@
+<odoo>
+
+    <menuitem id="menu_elearning_root" name="eLearning"/>
+
+    <menuitem id="menu_elearning_courses"
+              name="Cours"
+              parent="menu_elearning_root"/>
+
+    <menuitem id="menu_elearning_courses_list"
+              name="Tous les cours"
+              parent="menu_elearning_courses"
+              action="action_elearning_course"/>
+
+</odoo>
